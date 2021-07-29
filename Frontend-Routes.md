@@ -46,9 +46,9 @@ This page displays the users' saved Drinks
 ## `/user/reviews` page
 ## User Reviews page
 This page displays all the users' reviews
-* `GET /review/:id`
-* `PUT /review/:id`
-* `DELETE /review/:id`
+* `GET /reviews/:id`
+* `PUT /reviews/:id`
+* `DELETE /reviews/:id`
 
 ## Page Not Found
 This page displays on an invalid URL/route path
