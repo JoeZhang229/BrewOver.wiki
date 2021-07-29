@@ -1,6 +1,6 @@
 # Database Schema
 
-![Visual Database Diagram](https://github.com/JoeZhang229/FlyThru/blob/main/TravelThruDBSchema.png)
+![Visual Database Diagram](https://github.com/JoeZhang229/BrewOver/blob/main/BrewOver.png)
 
 ### `users`
 |  column name   | data type | details                   |
