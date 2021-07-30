@@ -58,5 +58,6 @@
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
 | userId         | integer   | not null, foreign key     |
-| drinkId        | integer   | not null, foreign key     |
+| beerId         | integer   | not null, foreign key     |
+| cocktailId     | integer   | not null, foreign key     |
 
