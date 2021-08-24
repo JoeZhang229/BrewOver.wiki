@@ -19,16 +19,9 @@ Displays a sign up form
 * `GET /users/signup`
 * `POST /users/signup`
 
-## `/user/username` page
-### User Profile page
-This page displays the users profile
-* `GET /user/:id`
-* `PUT /user/:id`
-* `DELETE /user/:id`
-
-## `/drinks/:id` page
-## Drinks Info Page
-This page displays the selected drink information and review(s) 
+## `/beers/:id` page
+## beers Info Page
+This page displays the selected drink information
 * `GET /drinks/:id`
 * `GET /drinks/reviews/:id`
 * `PUT /reviews/:id`
